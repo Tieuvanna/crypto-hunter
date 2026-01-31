@@ -217,3 +217,4 @@ while True:
         print(f"[{z} | Found:{ff}]  Hex: {convert_hex}")
         print(f"{'-' * 66}")
 
+
